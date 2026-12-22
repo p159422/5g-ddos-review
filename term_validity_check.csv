@@ -1,0 +1,41 @@
+term,openalex_id,title,judgment_from_title
+reinforcement learning,W4413074379,Enhancing DDoS Defense in the Internet of Energy Through Intelligent Task Scheduling Framework,unclear
+reinforcement learning,W7128523078,Design of an AI-driven secure 5G-SDN framework with federated reinforcement learning ...,own method
+reinforcement learning,W4403091078,Advancements in Cloud Security: Leveraging Machine Learning for Threat Detection,other role / mention
+reinforcement learning,W4323767264,Reinforcement Learning-Based Slice Isolation Against DDoS Attacks in Beyond 5G Networks,own method
+reinforcement learning,W4283689906,Smart offload chain: a proposed architecture for blockchain assisted fog offloading in smart city,unclear
+reinforcement learning,W7143279150,A Comprehensive Survey on Deep Learning-Based DoS/DDoS Detection and Resource Management in 5G Network Slicing,survey
+reinforcement learning,W4405087754,FusionSec-IoT: A Federated Learning-Based Intrusion Detection System ...,other role / mention
+reinforcement learning,W7171367520,A Deep Reinforcement Learning-Based Adaptive Framework for Early DDoS Attack Detection ...,own method
+reinforcement learning,W4410563245,Design of an autonomous multi-agent-based defense system against DDoS attacks in the IIoT environment,unclear
+reinforcement learning,W7143345834,Reinforcement learning based security method for IoT-Edge computing,own method
+reinforcement learning,W4367052796,A Deep Reinforcement Learning-based DDoS Attack Mitigation Scheme ... Fog-Assisted Cloud,own method
+reinforcement learning,W3034315788,Multi-layered intrusion detection and prevention in the SDN/NFV enabled cloud of 5G networks using AI-based defense mechanisms,unclear
+reinforcement learning,W4287888410,Resource Provisioning for Mitigating Edge DDoS Attacks in MEC-Enabled SDVN,unclear
+reinforcement learning,W4414026389,QoSentry: A Reinforcement Learning Framework for QoS-Preserving DDoS Mitigation in SDN,own method
+reinforcement learning,W7149969493,Adaptive Deep Reinforcement Learning: A Novel Framework for DDoS Detection on Resource-Constrained Edge Devices,own method
+reinforcement learning,W4409524537,iQUIC: ... defending QUIC connection ID-based DoS attack using advantage actor-critic RL,own method
+reinforcement learning,W4399619747,Resource-Efficient Low-Rate DDoS Mitigation With Moving Target Defense in Edge Clouds,unclear
+reinforcement learning,W7161394283,ULTIMATE: A Multi-Agent Deep Reinforcement Learning Framework ... intrusion detection,own method
+reinforcement learning,W7217182181,Leveraging Artificial Intelligence for Advanced Proactive Threat Detection ... SaaS,other role / mention
+reinforcement learning,W4396669024,A novel approach detection for IIoT attacks via artificial intelligence,other role / mention
+federated learning,W4413267112,Towards enhancing security for upcoming 6G-ready smart grids through federated learning and cloud solutions,own method
+federated learning,W7160248986,"Vehicular networks: a survey on security, privacy and future challenges",survey
+federated learning,W7155193939,BlockWave: A Blockchain-Enabled Security Architecture ... 6G-Powered IoT Networks,other role / mention
+federated learning,W7164854359,Lightweight and Energy-Aware Intrusion Detection for Industrial IoT Using TinyML and Edge AI,own method (known from abstract)
+federated learning,W4412987679,Advanced intrusion detection in the IIoT using federated learning and LSTM models,own method
+federated learning,W4405087754,FusionSec-IoT: A Federated Learning-Based Intrusion Detection System ...,own method
+federated learning,W7214630110,AI-Native Security for 5G and 6G O-RAN: A Survey ...,survey
+federated learning,W7217182181,Leveraging Artificial Intelligence ... SaaS Ecosystem Architectures,other role / mention
+federated learning,W4409564464,Blockchain-Enhanced Security for 5G Edge Computing in IoT,unclear
+federated learning,W4409071058,Use of Machine Learning and Deep Learning in Intrusion Detection for IoT,other role / mention
+federated learning,W4417089165,"FORT-IDS: a federated, optimized, robust and trustworthy intrusion detection system for IIoT security",own method
+federated learning,W4403014730,An intelligent native network slicing security architecture empowered by federated learning,own method
+federated learning,W4403094347,Mitigating Distributed DoS Attacks on Bandwidth Allocation for Federated Learning in Mobile Edge Networks,other role (FL is the target)
+federated learning,W7166298337,Federated edge AI framework for resilient DDoS defense in edge computing,own method
+federated learning,W4411738375,A swarm Intelligence-Driven Collaborative Intrusion Detection System (CIDS) for 6G-IoT networks,unclear
+federated learning,W7166879644,A Systematic Literature Review of Intrusion Detection and Prevention Frameworks for Industrial Communication Protocols,survey
+federated learning,W4411152460,Edge-FLGuard: A Federated Learning Framework for Real-Time Anomaly Detection in 5G-Enabled IoT,own method
+federated learning,W7160948557,Edge-Sage: GraphSAGE Framework for Decentralized Intrusion Detection in Edge IoT Networks,unclear
+federated learning,W7163705119,A Comprehensive and Unified Survey on Blockchain-Enabled SDN Cybersecurity,survey
+federated learning,W7212026066,Real-Time Anomaly Detection Using Federated Learning in Edge Devices,own method

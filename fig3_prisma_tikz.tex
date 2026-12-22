@@ -1,0 +1,37 @@
+\begin{tikzpicture}[
+  font=\footnotesize, >={Stealth[length=2mm]},
+  bx/.style={draw, line width=0.6pt, align=center, text width=#1, minimum height=1.25cm, inner sep=3pt, fill=white},
+  bx/.default=4.6cm,
+  hd/.style={draw, line width=0.6pt, fill=yellow!40, align=center, minimum height=0.75cm, font=\footnotesize\bfseries},
+  st/.style={draw, line width=0.6pt, fill=blue!18, rounded corners=4pt, minimum width=0.62cm, font=\footnotesize\bfseries},
+  arr/.style={->, line width=0.7pt}
+]
+% columns: main x=3.0, side x=8.1, other x=13.4
+\node[bx] (id1) at (3.0,0) {Records identified from OpenAlex\\(title, abstract and keywords;\\2019 to 13 Dec 2026; three term groups)\\\mbox{$n = 1{,}274$}};
+\node[bx=4.4cm] (rm1) at (8.1,0) {Records removed before screening:\\other document types (preprints, chapters,\\theses, datasets) or not in English\\\mbox{$n = 178$}};
+\node[bx] (sc1) at (3.0,-2.3) {Records screened\\(articles, conference papers and\\reviews in English)\\\mbox{$n = 1{,}096$}};
+\node[bx=4.4cm] (ex1) at (8.1,-2.3) {Records excluded:\\not published in a\\CWTS core source\\\mbox{$n = 531$}};
+\node[bx] (in1) at (3.0,-4.6) {Studies included in the\\bibliometric analysis\\\mbox{$n = 565$}};
+% other methods
+\node[bx=4.4cm] (id2) at (13.4,0) {Records from citation tracking\\and a search for recent\\(2025--2026) reviews\\\mbox{$n = 79$}};
+\node[bx=4.4cm] (sc2) at (13.4,-2.3) {Records checked for relevance and\\against their registry record\\(DOI, title, authors, year)\\\mbox{$n = 79$}};
+% synthesis
+\node[bx=7.0cm] (syn) at (8.1,-6.9) {\textbf{Works cited in the thematic synthesis (Section V)}\\\mbox{$n = 123$}\\(44 from the corpus, 79 from other methods)};
+\node[bx=3.3cm, minimum height=0.95cm] (full) at (6.15,-8.85) {Read in full\\\mbox{$n = 29$}};
+\node[bx=3.3cm, minimum height=0.95cm] (abs) at (10.05,-8.85) {Checked against abstract\\and record (\mbox{$n = 94$})};
+% arrows
+\draw[arr] (id1) -- (rm1); \draw[arr] (sc1) -- (ex1);
+\draw[arr] (id1) -- (sc1); \draw[arr] (sc1) -- (in1);
+\draw[arr] (id2) -- (sc2);
+\draw[arr] (in1.south) |- node[pos=0.25, left, align=right, font=\scriptsize\itshape] {most cited and\\newest, \mbox{$n = 44$}} (syn.west);
+\draw[arr] (sc2.south) |- (syn.east);
+\draw[arr] (syn.south -| full.north) -- (full.north);
+\draw[arr] (syn.south -| abs.north) -- (abs.north);
+% headers
+\node[hd, minimum width=9.9cm] (h1) at (5.55,1.35) {Identification of studies via database (OpenAlex)};
+\node[hd, minimum width=4.6cm] (h2) at (13.4,1.35) {Identification via other methods};
+% stage bars
+\node[st, minimum height=1.95cm] (s1) at (0.0,0) {}; \node[rotate=90, font=\scriptsize\bfseries] at (s1) {Identification};
+\node[st, minimum height=1.95cm] (s2) at (0.0,-2.3) {}; \node[rotate=90, font=\footnotesize\bfseries] at (s2) {Screening};
+\node[st, minimum height=5.7cm] (s3) at (0.0,-6.8) {}; \node[rotate=90, font=\footnotesize\bfseries] at (s3) {Included};
+\end{tikzpicture}
